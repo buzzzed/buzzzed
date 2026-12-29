@@ -26,7 +26,7 @@ Python, FastAPI, hybrid search, Claude · [Live app](https://studysearch.onrende
 
 | Project | What it does |
 |---|---|
-| [ESP32 IoT hub](https://github.com/buzzzed/esp32-mqtt-iot-hub) | ESP32 sensor nodes, a from-scratch C++ MQTT broker, a rules engine and a dashboard on a Raspberry Pi |
+| [ESP32 IoT hub](https://github.com/buzzzed/esp32-mqtt-iot-hub) | ESP32 sensor nodes, a rules engine and a web dashboard, built around a C++ MQTT broker on a Raspberry Pi |
 | [Gridcast](https://github.com/buzzzed/gridcast) | Day-ahead electricity load forecasts from 16 years of PJM data |
 | [Arb detector](https://github.com/buzzzed/arb-detector) | Matches Kalshi and Polymarket contracts and flags price gaps after fees |
 | [Ammonia detector](https://github.com/buzzzed/Ammonia-Detector-code) | Arduino sketch that sorts a sensor reading into three concentration ranges |
