@@ -10,11 +10,11 @@ An agent that finds internships, scores them against a verified profile and fill
 
 Python, FastAPI, Playwright, React · [internpilot.dev](https://internpilot.dev)
 
-### BenchAgent
+### [BenchAgent](https://github.com/buzzzed/BenchAgent)
 
 An agent that runs real hardware on a Raspberry Pi. Give it a goal and it reads the part's datasheet, writes Python, runs it over SSH and uses the sensor readings to check whether it worked.
 
-Python, NVIDIA Nemotron, Raspberry Pi, FastAPI · Team project, code currently private
+Python, NVIDIA Nemotron, Raspberry Pi, FastAPI
 
 ### [StudySearch](https://github.com/buzzzed/StudySearch)
 
